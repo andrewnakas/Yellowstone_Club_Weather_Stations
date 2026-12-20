@@ -1,10 +1,7 @@
 {
   "station_id": "YCAND",
   "station_name": "Andesite",
-  "timestamp": "2026-12-19T21:58:53.972545",
-  "data": {
-    "headers": [],
-    "rows": []
-  },
+  "timestamp": "2026-12-20T00:25:54.634808",
+  "error": "Timeout 60000ms exceeded.",
   "url": "https://www.weather.gov/wrh/timeseries?site=YCAND&hours=168&units=english&chart=on&headers=on&obs=tabular&hourly=false&pview=full&font=12&plot="
 }
